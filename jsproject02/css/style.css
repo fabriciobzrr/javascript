@@ -1,0 +1,156 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  height: 100%;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  min-height: 100vh;
+  position: relative;
+  overflow-y: hidden;
+  letter-spacing: 2px;
+  min-width: 100vw;
+  min-height: 100vh;
+  background-image: url(../img/main-bg.jpg);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.header {
+  width: 30rem;
+  margin: 0 auto;
+  border-left: 5px solid yellow;
+}
+
+h1 {
+  text-align: left;
+  margin: 2rem 0 2rem 1rem;
+  font-size: 3rem;
+  font-weight: 400;
+  color: yellow;
+  font-style: italic;
+  text-shadow: 0 0 5px #0000008a;
+}
+
+.main-section {
+  background-color: white;
+  width: 35rem;
+  padding: 2rem;
+  margin: 0 auto;
+  box-shadow: 0 0 8px #00000079;
+}
+
+label,
+input[type="radio"] {
+  padding-right: 10px;
+}
+
+input[type="number"] {
+  width: 120px;
+  height: 60px;
+  padding-left: 0.5rem;
+  outline: none;
+  border-color: transparent;
+  border-left: 3px solid #601363;
+  background-color: #ccc;
+  color: #000;
+  font-size: 1.2rem;
+  transition: padding-left 0.3s ease;
+}
+
+input[type="number"]:focus {
+  padding-left: 0.8rem;
+  border-left: 3px solid rgb(37, 134, 42);
+}
+
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+div.input-number,
+div.input-radio {
+  margin-bottom: 3rem;
+}
+
+.input-radio {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.input-number label {
+  font-weight: bold;
+}
+
+.input-radio p {
+  font-weight: bold;
+  display: inline-block;
+  padding-right: 10px;
+}
+
+label:nth-child(3) {
+  color: blue;
+}
+
+label:nth-child(5) {
+  color: purple;
+}
+
+input#btn {
+  width: fit-content;
+  display: block;
+  text-align: center;
+  text-transform: uppercase;
+  font-weight: bolder;
+  letter-spacing: 2px;
+  margin: 0 auto 3rem;
+  padding: 1rem 3rem;
+  border: none;
+  color: white;
+  font-size: 1.2rem;
+  background: linear-gradient(to right, #ba2bbe, #601363);
+  cursor: pointer;
+  transition: background 0.5s ease-in;
+}
+
+input#btn:hover {
+  background: linear-gradient(to right, #601363, #ba2bbe);
+}
+
+p.results {
+  text-align: center;
+}
+
+img.image {
+  display: block;
+  width: 50%;
+  margin: 1rem auto 0;
+  border-radius: 50%;
+}
+
+a {
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+footer {
+  /* background-color: black; */
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  text-align: center;
+  padding: 1rem 0;
+}

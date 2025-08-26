@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/script.js"></script>
+    <title>Age Checker v1.0</title>
+  </head>
+  <body>
+    <header class="header">
+      <h1>Age Checker v1.0</h1>
+    </header>
+    <main>
+      <section class="main-section">
+        <form>
+          <div class="input-number">
+            <label for="born">Ano de Nascimento:</label>
+            <input
+              type="number"
+              name="born"
+              id="born"
+              min="0"
+              placeholder="Ano..."
+              required
+            />
+          </div>
+          <div class="input-radio">
+            <p>Sexo:</p>
+            <input type="radio" name="sex" id="male" checked required />
+            <label for="male">Masculino</label>
+            <input type="radio" name="sex" id="female" required />
+            <label for="female">Feminino</label>
+          </div>
+          <input type="button" id="btn" value="Verificar" onclick="verify()" />
+        </form>
+        <p class="results">Preencha os dados acima!</p>
+      </section>
+    </main>
+    <footer class="footer">
+      <p>
+        &copy;
+        <a href="https://github.com/fabriciobzrr" target="_blank"
+          >voXygen (Fabricio Bezerra)</a
+        >
+      </p>
+    </footer>
+  </body>
+</html>
